@@ -1,0 +1,73 @@
+
+body {
+    background-color: #eeeeee;
+    font-family: Arial, sans-serif;
+    margin: 0;
+}
+
+/* Navigation */
+nav {
+    background-color: purple;
+    padding: 15px;
+    text-align: center;
+}
+
+nav h2 {
+    color: white;
+}
+
+nav a {
+    color: yellow;
+    text-decoration: none;
+    margin: 15px;
+}
+
+/* Home */
+#home {
+    text-align: center;
+    background-color: lightblue;
+    padding: 40px;
+}
+
+#home img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 3px solid purple;
+}
+
+/* About and Contact */
+#about, #contact {
+    background-color: white;
+    padding: 30px;
+    margin: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    color: purple;
+}
+
+h3 {
+    color: black;
+}
+
+/* Footer */
+footer {
+    color: darkwhite;
+    text-align: center;
+    padding: 15px;
+}
+
+/* Responsive Design */
+@media (max-width: 600px) {
+    nav a {
+        display: inline-block;
+        margin: 8px;
+    }
+
+    #about, #contact {
+        margin: 10px;
+        padding: 20px;
+    }
+}
